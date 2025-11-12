@@ -1,0 +1,12 @@
+*{
+  margin: 0 ;
+  padding: 0;
+  box-sizing:border-box;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+.resizable-div {
+  resize: both; /* or horizontal, vertical */
+  overflow: auto; /* or scroll, hidden */
+  min-width: 1.5in;
+  min-height: 1.5in;
+}
